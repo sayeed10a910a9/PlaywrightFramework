@@ -1,0 +1,41 @@
+Language
+PW with TS or JS
+
+TS -> OOP Concepts to understand the framework or create a new framework
+async, await , promise
+logical solving -> String programs using loops, block statements
+identify how many times the word (and) occurred in a paragraph
+
+AI Age: line by line syntax is not mandatory
+
+Project
+Responsibilities or day to day tasks -> Agile methodology
+how many tests you are automating per day -> depends on complexity
+
+complex -> 50 steps 
+medium -> 30 steps
+easy -> 10 - 15 steps
+
+Challenges you faced while doing automation
+Domain knowledge
+
+Framework
+explain the framework, project structure
+How the execution starts
+How the test executes
+How the test ends
+
+PW concepts
+
+what are the advantages of PW with comparing to other automation tools
+accessibility locators
+
+Select drop down
+Upload files
+Download files
+Frames
+multiple windows
+
+CI CD Pipelines
+
+AI usage in the project
